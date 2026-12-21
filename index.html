@@ -3,42 +3,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
+    <title>Georgian Table — Traditional Georgian Recipes & Cuisine</title>
+    <meta name="description" content="Discover authentic Georgian recipes, from Adjarian khachapuri and khinkali to lobio and pkhali. Cook traditional dishes with clear ingredients and instructions.">
+    <meta name="keywords" content="Georgian recipes, Georgian cuisine, khachapuri, khinkali, lobio, pkhali">
+    <meta name="author" content="Georgian Table">
+    <meta property="og:title" content="Georgian Table — Traditional Georgian Recipes">
+    <meta property="og:description" content="An authentic guide to beloved dishes from Georgia.">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://rezi1135.github.io/lecture-4/">
     <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Georgian Table",
+      "url": "https://rezi1135.github.io/lecture-4/",
+      "description": "Traditional Georgian recipes and cuisine."
+    }
+    </script>
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <header class="site-header">
+        <nav class="nav-wrap" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Georgian Table home">
+                <span class="brand-mark">ა</span>
+                <span>Georgian Table</span>
+            </a>
+            <ul class="nav-links">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="contact-section" id="contact">
-            <div class="contact-info">
-                <p class="eyebrow">Get in touch</p>
-                <h1>Contact Us</h1>
-                <p>Have a question or want to work together? Send us a message.</p>
+        <section class="hero">
+            <div class="hero-pattern" aria-hidden="true"></div>
+            <div class="hero-content">
+                <p class="eyebrow">A feast from the Caucasus</p>
+                <h1>Taste the tradition of <span>Georgia</span></h1>
+                <p>Explore generous, soulful recipes passed down through Georgian families—made for long tables and warm gatherings.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="recipes.html">Explore recipes</a>
+                    <a class="button button-secondary" href="about.html">Our story</a>
+                </div>
             </div>
+        </section>
 
-            <form class="contact-form">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" placeholder="Your name" required>
+        <section class="section" aria-labelledby="featured-heading">
+            <div class="section-heading">
+                <p class="eyebrow">From our table</p>
+                <h2 id="featured-heading">Beloved Georgian dishes</h2>
+            </div>
+            <div class="card-grid">
+                <article class="dish-card">
+                    <div class="dish-art art-cheese" aria-hidden="true">ხაჭო</div>
+                    <div class="dish-card-body">
+                        <span class="region">Imereti</span>
+                        <h3>Khachapuri</h3>
+                        <p>Warm bread filled with tangy, stretchy cheese—the heart of Georgian hospitality.</p>
+                        <a class="text-link" href="recipes.html#khachapuri">View recipe <span>→</span></a>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <div class="dish-art art-dumplings" aria-hidden="true">ხინკალი</div>
+                    <div class="dish-card-body">
+                        <span class="region">Mtskheta-Mtianeti</span>
+                        <h3>Khinkali</h3>
+                        <p>Juicy, pleated dumplings traditionally held by the top knot and enjoyed by hand.</p>
+                        <a class="text-link" href="recipes.html#khinkali">View recipe <span>→</span></a>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <div class="dish-art art-beans" aria-hidden="true">ლობიო</div>
+                    <div class="dish-card-body">
+                        <span class="region">Every region</span>
+                        <h3>Lobio</h3>
+                        <p>A comforting red bean stew brightened with herbs, garlic, walnuts and spices.</p>
+                        <a class="text-link" href="recipes.html#lobio">View recipe <span>→</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="you@example.com" required>
-
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
-
-                <button type="submit">Send Message</button>
-            </form>
+        <section class="tradition-section">
+            <div class="ornament" aria-hidden="true">♢ &nbsp; ♢ &nbsp; ♢</div>
+            <p class="eyebrow">Supra</p>
+            <h2>More than a meal</h2>
+            <p>In Georgia, food is an expression of welcome, history and joy. Every gathering begins with a shared table and every dish has a story.</p>
+            <a class="button button-light" href="about.html">Discover Georgian cuisine</a>
         </section>
     </main>
+
+    <footer>
+        <div class="footer-inner">
+            <a class="brand footer-brand" href="index.html"><span class="brand-mark">ა</span><span>Georgian Table</span></a>
+            <p>Traditional recipes, shared with care.</p>
+            <p>&copy; <span id="year">2026</span> Georgian Table</p>
+        </div>
+    </footer>
 </body>
 </html>

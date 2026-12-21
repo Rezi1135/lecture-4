@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Georgian Table</title>
+    <meta name="description" content="Contact Georgian Table with recipe questions, culinary suggestions or partnership ideas.">
+    <link rel="canonical" href="https://rezi1135.github.io/lecture-4/contact.html">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav-wrap" aria-label="Main navigation">
+            <a class="brand" href="index.html"><span class="brand-mark">ა</span><span>Georgian Table</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li><li><a href="recipes.html">Recipes</a></li><li><a href="about.html">About</a></li><li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contact-wrap">
+            <div class="contact-details">
+                <p class="eyebrow">Get in touch</p>
+                <h1>Join our table</h1>
+                <p>Have a family recipe, a question about Georgian cooking or an idea for a future feature? We would love to hear from you.</p>
+                <div class="contact-item"><strong>Email</strong><span>hello@georgiantable.com</span></div>
+                <div class="contact-item"><strong>Response time</strong><span>We usually reply within two business days.</span></div>
+            </div>
+            <form class="contact-form" id="contact-form" action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+                <button class="button" type="submit">Send message</button>
+                <p id="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <script>
+      document.getElementById("contact-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        document.getElementById("form-status").textContent =
+          "Thank you. Your message is ready to be sent.";
+        this.reset();
+      });
+    </script>
+    <footer><div class="footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">ა</span><span>Georgian Table</span></a><p>Traditional recipes, shared with care.</p><p>&copy; 2026 Georgian Table</p></div></footer>
+</body>
+</html>

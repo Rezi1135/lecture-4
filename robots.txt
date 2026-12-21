@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rezi1135.github.io/lecture-4/sitemap.xml
